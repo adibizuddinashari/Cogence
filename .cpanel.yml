@@ -1,4 +1,9 @@
 ---
 deployment:
   tasks:
-    - /bin/cp index.html cogence-logo.webp cogence-favicon.png hrdcorp-logo.png training-provider-logo.png "$HOME/public_html/"
+    - export DEPLOYPATH=/home/cogenceconsultin/public_html/
+    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp cogence-logo.webp $DEPLOYPATH
+    - /bin/cp cogence-favicon.png $DEPLOYPATH
+    - /bin/cp hrdcorp-logo.png $DEPLOYPATH
+    - /bin/cp training-provider-logo.png $DEPLOYPATH
