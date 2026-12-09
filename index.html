@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cogence Consulting — Simplify to Amplify</title>
+<title>Cogence Consulting | Simplify to Amplify</title>
+<link rel="icon" type="image/png" href="cogence-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -226,9 +227,9 @@ nav.scrolled { box-shadow: 0 2px 24px rgba(11,29,58,0.08); }
   display: inline-flex;
   align-items: stretch;
   background: var(--white);
-  border-radius: 16px;
+  border-radius: 13px;
   padding: 0;
-  margin-bottom: 48px;
+  margin-bottom: 38px;
   box-shadow:
     0 1px 0 rgba(255,255,255,0.9) inset,
     0 24px 60px -20px rgba(11,29,58,0.28),
@@ -242,8 +243,8 @@ nav.scrolled { box-shadow: 0 2px 24px rgba(11,29,58,0.08); }
   content: "";
   position: absolute;
   inset: 0;
-  border-radius: 16px;
-  padding: 1.5px;
+  border-radius: 13px;
+  padding: 1px;
   background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 30%, var(--accent) 75%, var(--navy) 100%);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
@@ -269,44 +270,28 @@ nav.scrolled { box-shadow: 0 2px 24px rgba(11,29,58,0.08); }
 }
 .credential-seal {
   position: relative;
-  width: 76px;
-  background: linear-gradient(140deg, var(--gold) 0%, var(--gold-deep) 100%);
+  width: 118px;
+  background: var(--white);
   display: grid;
   place-items: center;
   flex-shrink: 0;
+  padding: 16px 19px;
 }
-.credential-seal::before {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border-radius: 50%;
-  border: 1.5px dashed rgba(255,255,255,0.55);
-  animation: rotate 30s linear infinite;
-}
-.credential-seal-inner {
-  position: relative;
-  width: 44px; height: 44px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--gold);
-  display: grid;
-  place-items: center;
-  box-shadow: 0 4px 12px rgba(11,29,58,0.4), 0 0 0 3px rgba(255,255,255,0.95);
-}
-.credential-seal-inner svg {
-  width: 22px; height: 22px;
-  stroke-width: 2.5;
+.credential-seal img {
+  width: 80px;
+  height: auto;
+  display: block;
 }
 .credential-body {
-  padding: 16px 28px 16px 22px;
+  padding: 13px 22px 13px 18px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: left;
-  gap: 4px;
+  gap: 3px;
 }
 .credential-eyebrow {
-  font-size: 10px;
+  font-size: 8px;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -317,21 +302,21 @@ nav.scrolled { box-shadow: 0 2px 24px rgba(11,29,58,0.08); }
 }
 .credential-eyebrow::after {
   content: "";
-  width: 4px; height: 4px;
+  width: 3px; height: 3px;
   border-radius: 50%;
   background: var(--gold);
-  box-shadow: 0 0 0 3px rgba(212,165,116,0.25);
+  box-shadow: 0 0 0 2px rgba(212,165,116,0.25);
   animation: pulse 2.4s ease-in-out infinite;
 }
 .credential-title {
   font-family: var(--font-display);
-  font-size: 19px;
+  font-size: 15px;
   color: var(--navy);
   line-height: 1.15;
   margin: 2px 0;
 }
 .credential-sub {
-  font-size: 12.5px;
+  font-size: 10px;
   color: var(--text-muted);
   line-height: 1.4;
   font-weight: 400;
@@ -716,26 +701,13 @@ section { padding: 100px 48px; }
 }
 .services-credential-seal {
   flex-shrink: 0;
-  width: 64px; height: 64px;
-  border-radius: 50%;
-  background: linear-gradient(140deg, var(--gold) 0%, var(--gold-deep) 100%);
+  width: 90px; height: 90px;
   display: grid; place-items: center;
-  position: relative;
 }
-.services-credential-seal::before {
-  content: "";
-  position: absolute;
-  inset: 6px;
-  border-radius: 50%;
-  border: 1.5px dashed rgba(255,255,255,0.5);
-}
-.services-credential-seal-inner {
-  width: 38px; height: 38px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--gold);
-  display: grid; place-items: center;
-  box-shadow: 0 0 0 3px rgba(255,255,255,0.95);
+.services-credential-seal img {
+  width: 90px;
+  height: auto;
+  display: block;
 }
 .services-credential-text {
   flex: 1;
@@ -1192,10 +1164,12 @@ footer p { font-size: 13px; color: rgba(255,255,255,0.45); }
   }
   section { padding: 64px 24px; }
   .hero { padding: 140px 24px 80px; }
-  .credential { flex-direction: row; }
-  .credential-seal { width: 64px; }
-  .credential-title { font-size: 16px; }
-  .credential-sub { font-size: 11.5px; }
+  .credential { flex-direction: row; max-width: calc(100vw - 48px); }
+  .credential-seal { width: 70px; padding: 10px 12px; }
+  .credential-seal img { width: 46px; }
+  .credential-title { font-size: 13px; }
+  .credential-sub { font-size: 9.5px; }
+  .credential-eyebrow { font-size: 7px; }
   .hero h1 { font-size: clamp(34px, 8vw, 48px); }
   .hero-sub { font-size: 16px; }
   .hero-cards { grid-template-columns: 1fr; }
@@ -1352,17 +1326,8 @@ body[data-emphasis="amplified"] .services-credential-banner {
 <body data-emphasis="standard" data-strip="on" data-shimmer="on" data-bg="ice" data-italic="amplify" data-grid="on" data-accent-on="">
 
 <!-- ACCREDITATION STRIP -->
-<div class="accred-strip" aria-label="Accreditations">
+<div class="accred-strip" aria-label="Location">
   <div class="accred-strip-inner">
-    <span class="accred-strip-item">
-      <span class="accred-strip-seal" aria-hidden="true">✓</span>
-      <strong>HRDCorp Approved Training Provider</strong>
-    </span>
-    <span class="accred-strip-divider" aria-hidden="true"></span>
-    <span class="accred-strip-item">All programs claimable</span>
-    <span class="accred-strip-divider" aria-hidden="true"></span>
-    <span class="accred-strip-item">ISO &middot; MDR &middot; QMS specialists</span>
-    <span class="accred-strip-divider" aria-hidden="true"></span>
     <span class="accred-strip-item">Penang, Malaysia</span>
   </div>
 </div>
@@ -1404,13 +1369,13 @@ body[data-emphasis="amplified"] .services-credential-banner {
   <div class="hero-content">
 
     <!-- THE CREDENTIAL — the focal point -->
+    <h1>Simplify to <span class="emph emph-amp">Amplify,</span><br>Simplify without <span class="emph emph-comp">Compromise</span></h1>
+
+    <p class="hero-sub">A training and consultancy firm helping organizations build robust, practical quality and regulatory systems.</p>
+
     <div class="credential" role="img" aria-label="HRDCorp Approved Training Provider">
       <div class="credential-seal" aria-hidden="true">
-        <div class="credential-seal-inner">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12"></polyline>
-          </svg>
-        </div>
+        <img src="training-provider-logo.png" alt="HRDCorp Approved Training Provider" loading="lazy" />
       </div>
       <div class="credential-body">
         <div class="credential-eyebrow">Official Accreditation</div>
@@ -1418,10 +1383,6 @@ body[data-emphasis="amplified"] .services-credential-banner {
         <div class="credential-sub">Certified partner for <strong>claimable</strong>, industry-focused programs.</div>
       </div>
     </div>
-
-    <h1>Simplify to <span class="emph emph-amp">Amplify,</span><br>Simplify without <span class="emph emph-comp">Compromise</span></h1>
-
-    <p class="hero-sub">A training and consultancy firm helping organizations build robust, practical, and sustainable quality and regulatory systems — built for real-world operations.</p>
 
   </div>
 </section>
@@ -1435,7 +1396,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
       </div>
       <div class="hero-card-num">17+</div>
       <div class="hero-card-title">Training Modules</div>
-      <div class="hero-card-sub">ISO, MDR, FDA QSR, validation, risk &amp; quality tools.</div>
+      <div class="hero-card-sub">ISO, EU MDR, FDA QMSR, validation, risk &amp; quality tools.</div>
     </div>
 
     <!-- featured HRDCorp card -->
@@ -1508,7 +1469,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
   <div class="section-inner">
     <div class="section-label reveal">Core Values</div>
     <div class="section-title reveal">The principles that<br>shape our work.</div>
-    <div class="section-desc reveal">Four guiding values that show up in every engagement — from a single workshop to a multi-month QMS build.</div>
+    <div class="section-desc reveal">Four guiding values that show up in every engagement, from a single workshop to a multi-month QMS build.</div>
     <div class="values-grid">
       <div class="value-card reveal">
         <div class="value-num">01</div>
@@ -1539,21 +1500,17 @@ body[data-emphasis="amplified"] .services-credential-banner {
   <div class="section-inner">
     <div class="section-label reveal">Our Services</div>
     <div class="section-title reveal">Training &amp; consultancy<br>built for regulated industries.</div>
-    <div class="section-desc reveal">From ISO 13485 to FDA QMSR, from gap assessments to corrective action — we deliver programs that translate compliance into capability.</div>
+    <div class="section-desc reveal">From ISO 13485 to FDA QMSR, from gap assessments to corrective action, delivering programs that translate compliance into capability.</div>
 
     <!-- Services-level credential banner -->
     <div class="services-credential-banner reveal">
       <div class="services-credential-seal" aria-hidden="true">
-        <div class="services-credential-seal-inner">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12"></polyline>
-          </svg>
-        </div>
+        <img src="hrdcorp-logo.png" alt="HRDCorp Claimable" loading="lazy" />
       </div>
       <div class="services-credential-text">
         <div class="eyebrow">HRDCorp Accredited</div>
         <h3>All training programs are HRDCorp claimable</h3>
-        <p>Reclaim the full cost of training back through your HRDCorp levy — every module below qualifies.</p>
+        <p>Reclaim the full cost of training back through your HRDCorp levy. Every module below qualifies.</p>
       </div>
       <div class="services-credential-stats">
         <div class="services-credential-stat">
@@ -1561,7 +1518,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
           <div class="services-credential-stat-label">Claimable</div>
         </div>
         <div class="services-credential-stat">
-          <div class="services-credential-stat-num">17+</div>
+          <div class="services-credential-stat-num">18+</div>
           <div class="services-credential-stat-label">Modules</div>
         </div>
       </div>
@@ -1577,7 +1534,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
             <h3>Training Programs</h3>
           </div>
           <div class="service-tab-right">
-            <span class="service-tab-count">17 modules</span>
+            <span class="service-tab-count">18 modules</span>
             <svg class="service-tab-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
         </button>
@@ -1591,16 +1548,19 @@ body[data-emphasis="amplified"] .services-credential-banner {
             <li>Medical Device Manufacturing Process Validation</li>
             <li>Medical Device Single Audit Program (MDSAP)</li>
             <li>EU Medical Device Regulation (EU MDR 2017/745)</li>
-            <li>Understanding the US FDA QSR and QMSR Requirements</li>
             <li>Understanding the US FDA QMSR Requirements</li>
+            <li>FDA 21 CFR Part 820 Awareness for the Member of Management</li>
             <li>Introduction to Medical Device Manufacturing</li>
             <li>Eight Disciplines of Problem Solving (8D)</li>
             <li>The New 7 QC Tools</li>
             <li>FMEA for the Medical Device Industry</li>
             <li>Principles of Software Validation</li>
-            <li>The Basic 7 QC Tools</li>
             <li>Root Cause Analysis</li>
-            <li>Principles of Error Proofing</li>
+            <li>8D Problem Solving Process</li>
+            <li>ISO 9001:2015 Quality Management System Requirements</li>
+            <li>ISO 9001:2015 Internal Auditing Training</li>
+            <li>ISO 9001:2026 Quality Management System Requirements</li>
+            <li>ISO 9001:2026 Internal Auditing Training</li>
           </ul>
           <p class="service-note">
             The list of training programs above is non-exhaustive. All programs are
@@ -1622,7 +1582,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
           </div>
         </button>
         <div class="service-tab-body collapsed">
-          <p class="service-tab-desc">Tailored engagements — from gap assessment to full QMS build</p>
+          <p class="service-tab-desc">Tailored engagements, from gap assessment to full QMS build</p>
           <ul class="service-list">
             <li>Quality Management System development &amp; improvement</li>
             <li>Internal Audit support</li>
@@ -1633,7 +1593,7 @@ body[data-emphasis="amplified"] .services-credential-banner {
           <p class="service-note">The list of consultancy services above is non-exhaustive. At Cogence Consulting, we tailor our services to meet our clients' needs.</p>
           <div class="why-card" style="margin: 0 24px 24px;">
             <h4>Why Cogence?</h4>
-            <p><strong>Cogent</strong> &mdash; (of an argument or case) clear, logical, and convincing. The same standard we apply to every quality system, audit, and training program we deliver.</p>
+            <p><strong>Cogent</strong>: (of an argument or case) clear, logical, and convincing. The same standard we apply to every quality system, audit, and training program we deliver.</p>
           </div>
         </div>
       </div>
@@ -1647,33 +1607,33 @@ body[data-emphasis="amplified"] .services-credential-banner {
   <div class="triptych-intro">
     <div class="section-label reveal">How we work with you</div>
     <h2 class="section-title reveal" id="triptych-heading">From classroom to audit room to shop floor</h2>
-    <p class="section-desc reveal">Three lenses — training, compliance, and hands-on implementation — so standards translate into lasting capability.</p>
+    <p class="section-desc reveal">Three lenses: training, compliance, and hands-on implementation, so standards translate into lasting capability.</p>
   </div>
   <div class="triptych">
     <article class="triptych-panel reveal">
       <span class="triptych-divider" aria-hidden="true"></span>
-      <img src="https://picsum.photos/id/431/800/600" alt="" loading="lazy" width="800" height="600">
+      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="ISO training workshop" loading="lazy" width="800" height="600">
       <div class="triptych-panel-inner">
-        <span class="triptych-num">01 — Training</span>
+        <span class="triptych-num">01: Training</span>
         <h3>Build capability your teams keep</h3>
-        <p>HRDCorp-claimable workshops on ISO 13485, MDR, FDA QMSR, validation, and quality tools — designed for retention and real application.</p>
+        <p>HRDCorp-claimable workshops on ISO 13485, EU MDR, FDA QMSR, validation, and quality tools, designed for retention and real application.</p>
       </div>
     </article>
     <article class="triptych-panel reveal">
       <span class="triptych-divider" aria-hidden="true"></span>
-      <img src="https://picsum.photos/id/1060/800/600" alt="" loading="lazy" width="800" height="600">
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Compliance document review" loading="lazy" width="800" height="600">
       <div class="triptych-panel-inner">
-        <span class="triptych-num">02 — Compliance</span>
+        <span class="triptych-num">02: Compliance</span>
         <h3>See gaps before regulators do</h3>
         <p>Gap assessments, internal audit support, and corrective-action guidance aligned to your QMS and the standards that matter to your market.</p>
       </div>
     </article>
     <article class="triptych-panel reveal">
-      <img src="https://picsum.photos/id/20/800/600" alt="" loading="lazy" width="800" height="600">
+      <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Quality implementation on operations floor" loading="lazy" width="800" height="600">
       <div class="triptych-panel-inner">
-        <span class="triptych-num">03 — Implementation</span>
+        <span class="triptych-num">03: Implementation</span>
         <h3>Make the system work in operations</h3>
-        <p>Technical support for risk management, process validation, and QMS improvement — so documentation becomes behaviour on the floor.</p>
+        <p>Technical support for risk management, process validation, and QMS improvement, so documentation becomes behaviour on the floor.</p>
       </div>
     </article>
   </div>
@@ -1723,8 +1683,11 @@ body[data-emphasis="amplified"] .services-credential-banner {
 
 <!-- FOOTER -->
 <footer>
-  <p>&copy; 2025 Cogence Consulting Sdn. Bhd. All rights reserved.</p>
-  <span class="footer-tagline">"Simplify to Amplify, Simplify without Compromise"</span>
+  <div>
+    <p>&copy; 2025 Cogence Consulting Sdn. Bhd. All rights reserved.</p>
+    <p style="font-size:11px; color:rgba(255,255,255,0.3); margin-top:4px;">Reg. No. 202501002204 (1603618-A)</p>
+  </div>
+  <span class="footer-tagline">"Ready to amplify your system"</span>
 </footer>
 
 <script>
