@@ -1,0 +1,4 @@
+---
+deployment:
+  tasks:
+    - /bin/cp index.html cogence-logo.webp cogence-favicon.png hrdcorp-logo.png training-provider-logo.png "$HOME/public_html/"
